@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build output
+client/dist/
+dist/
+build/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Generated OSM data
+server/src/data/osm/*.raw.json
+server/src/data/osm/test-output.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
