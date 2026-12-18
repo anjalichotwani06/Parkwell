@@ -18,3 +18,8 @@ export const fetchRecommendations = (q) => post('/api/parking/recommend', q);
 export const createClaim = (data) => post('/api/claims', data);
 export const arriveClaim = (id) => post(`/api/claims/${id}/arrive`, {});
 export const cancelClaim = (id) => post(`/api/claims/${id}/cancel`, {});
+export async function getSummary() {
+  const res = await fetch('/api/analytics/summary');
+  if (!res.ok) throw new Error('Failed to load summary');
+  return res.json();
+}
